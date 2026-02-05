@@ -1,0 +1,78 @@
+.yes-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  /* position: relative;
+  z-index: 1; */
+}
+
+.yes-card {
+  background: white;
+  padding: 50px;
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  animation: pop 0.8s ease;
+  position: relative;
+  z-index: 3;  
+}
+
+.yes-card h1 {
+  font-size: 2.5rem;
+}
+
+.yes-card h2 {
+  margin-top: 25px;
+  color: #ff4d6d;
+}
+
+.yes-card p {
+  font-size: 1.1rem;
+  margin-top: 20px;
+  line-height: 1.6;
+}
+
+.hearts {
+  font-size: 1.8rem;
+  margin: 15px 0;
+  animation: float 1.5s infinite alternate;
+}
+
+/* animations */
+@keyframes pop {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes float {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-10px);
+  }
+}
+.gift-btn {
+  margin-top: 25px;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 25px;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.gift-btn:hover {
+  background: #e63956;
+  transform: scale(1.05);
+}

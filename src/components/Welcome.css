@@ -1,0 +1,71 @@
+.welcome-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  /* position: relative;
+  z-index: 1; */
+}
+
+.card {
+  background: white;
+  padding: 40px 50px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  animation: pop 0.8s ease;
+  z-index: 3;
+}
+
+.card h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.heart {
+  animation: beat 1s infinite;
+}
+
+.hearts {
+  font-size: 1.5rem;
+  margin: 10px 0 20px;
+}
+
+.card p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  color: #444;
+}
+
+.card button {
+  padding: 12px 30px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 25px;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.card button:hover {
+  transform: scale(1.05);
+  background: #ff2e55;
+}
+
+@keyframes beat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

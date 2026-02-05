@@ -1,0 +1,30 @@
+.fireflies {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1; /* background ke upar, card se niche */
+}
+
+.firefly {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: radial-gradient(circle, #fff, #ffd6e7, transparent);
+  border-radius: 50%;
+  opacity: 0.8;
+  animation: fly 8s linear infinite;
+}
+
+@keyframes fly {
+  0% {
+    transform: translate(0, 0) scale(0.6);
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(60px, -120px) scale(1.2);
+    opacity: 0;
+  }
+}

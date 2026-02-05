@@ -1,0 +1,51 @@
+.gift-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+  /* position: relative;
+  z-index: 1; */
+}
+
+.gift-card {
+  background: white;
+  padding: 50px;
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: 0 20px 45px rgba(0,0,0,0.2);
+  animation: fadeIn 1s ease;
+  position: relative;
+  z-index: 3;
+}
+
+.gift-box {
+  font-size: 4rem;
+  margin: 20px 0;
+  animation: bounce 1.2s infinite;
+}
+
+.gift-card h1 {
+  color: #ff4d6d;
+}
+
+.gift-card h2 {
+  margin-top: 20px;
+  color: #6a0572;
+}
+
+.gift-card p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* animations */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
