@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/valentine-gift/static/css/main.e81ac4c2.css",
+    "main.js": "/valentine-gift/static/js/main.b6f6be9b.js",
+    "index.html": "/valentine-gift/index.html",
+    "main.e81ac4c2.css.map": "/valentine-gift/static/css/main.e81ac4c2.css.map",
+    "main.b6f6be9b.js.map": "/valentine-gift/static/js/main.b6f6be9b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e81ac4c2.css",
+    "static/js/main.b6f6be9b.js"
+  ]
+}
